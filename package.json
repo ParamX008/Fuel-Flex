@@ -1,0 +1,43 @@
+{
+  "name": "fuel-flex-mern",
+  "version": "2.0.0",
+  "description": "A complete e-commerce website for gym supplements and apparel built with MERN stack (MongoDB, Express.js, React, Node.js)",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-deps": "npm install && cd backend && npm install && cd ../frontend && npm install --legacy-peer-deps",
+    "seed": "cd backend && npm run seed",
+    "start": "cd backend && npm start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ParamX008/Fuel-Flex.git"
+  },
+  "keywords": [
+    "ecommerce",
+    "mern",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express",
+    "fitness",
+    "supplements"
+  ],
+  "author": "Fuel & Flex Team",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ParamX008/Fuel-Flex/issues"
+  },
+  "homepage": "https://github.com/ParamX008/Fuel-Flex#readme",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
